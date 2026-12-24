@@ -153,7 +153,7 @@ def choice(role):
                 else:
                     Error()
             if act == "4":
-                contact = input("Контакты: ")
+                contact = input("Укажите ваш номер телефона: ")
                 with open("orders.json", "r", encoding="utf-8") as f:
                     orders = json.load(f)
                 order = {"contact": contact, "base": base, "cart": cart, "total": total}
